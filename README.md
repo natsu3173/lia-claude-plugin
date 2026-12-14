@@ -27,13 +27,13 @@ only the business units and screens that your roles in Lightem open.
 **Claude (web, desktop and Cowork).** Once Lightem is listed in Claude's
 directory, search for Lightem under Connectors or Plugins. You can also go to
 Customize › Plugins › Add › Add marketplace, enter `natsu3173/lia-claude-plugin`, and install
-**lia**.
+**lightem**.
 
 **Claude Code.**
 
 ```
 /plugin marketplace add natsu3173/lia-claude-plugin
-/plugin install lia@lightem
+/plugin install lightem@lightem
 ```
 
 The first time Claude uses Lightem, it opens the Lightem approval page. Sign
