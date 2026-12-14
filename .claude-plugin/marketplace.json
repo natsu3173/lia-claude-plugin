@@ -1,0 +1,36 @@
+{
+  "name": "lightem",
+  "owner": {
+    "name": "Lightem Solutions Inc.",
+    "email": "Lightem2023@gmail.com",
+    "url": "https://lightemtorchph.app"
+  },
+  "metadata": {
+    "description": "Lia's skills and the Lightem connector for Claude."
+  },
+  "plugins": [
+    {
+      "name": "lia",
+      "source": "./plugins/lia",
+      "description": "Lightem skills for Claude through your company's Lightem connector: reports and dashboards, setup, petty cash, inventory setup and chart of accounts, Sales, IMS, Fixed Assets, Hotel, Automotive and School records as drafts you check, bank reconciliation, BIR reports, books checks, PDFs and slides in your business unit's colours, and signing out or switching to another company or account.",
+      "category": "productivity",
+      "keywords": [
+        "lia",
+        "lightem",
+        "accounting",
+        "reports",
+        "inventory",
+        "sales",
+        "hotel",
+        "automotive",
+        "school",
+        "fixed-assets",
+        "bank-reconciliation",
+        "bir",
+        "drafts",
+        "documents"
+      ],
+      "homepage": "https://lightemtorchph.app"
+    }
+  ]
+}

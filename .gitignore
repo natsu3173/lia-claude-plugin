@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/
+# The directory form answers are a local copy (npm run sync:claude-plugins).
+FORM-ANSWERS.md
