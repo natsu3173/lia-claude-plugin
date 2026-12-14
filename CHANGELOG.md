@@ -3,7 +3,8 @@
 Every version of the Lightem plugin for Claude. Claude installs a new version
 when `version` in `plugins/lightem/.claude-plugin/plugin.json` changes.
 Changes to the Lightem connector itself (new reports, record kinds or rules)
-reach Claude at once and are not listed here.
+reach Claude as soon as the server is updated, without reinstalling. They are
+listed under the release that follows them.
 
 ## 1.2.1 (2026-12-14)
 
