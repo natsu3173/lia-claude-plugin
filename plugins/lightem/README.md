@@ -55,6 +55,7 @@ person, ask Claude "sign me out of Lightem" (skill `lia-switch-account`).
 - `lia-fixed-assets`: Use for Lightem Fixed Assets work.
 - `lia-hotel`: Use for Lightem Hotel work.
 - `lia-inventory`: Use for Lightem inventory (IMS) work.
+- `lia-investors`: Use for Lightem Investors work.
 - `lia-report-fixes`: Use when the person wants Lightem's statements or reports made right, or modules reconciled with the books.
 - `lia-reports`: Use when the person asks about figures in Lightem.
 - `lia-sales`: Use for Lightem Sales work.

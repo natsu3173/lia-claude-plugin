@@ -6,6 +6,21 @@ Changes to the Lightem connector itself (new reports, record kinds or rules)
 reach Claude as soon as the server is updated, without reinstalling. They are
 listed under the release that follows them.
 
+## 1.3.0 (2026-12-15)
+
+- New skill `lia-investors`: use for Lightem Investors work.
+- Updated the plugin's README.
+- The Lightem connector changed in Accounting and statements, Prepared records
+  and Connection, sign-in and limits. Claude gets these changes from the
+  server, without reinstalling.
+- Investors from Claude: ask what you owe your investors, who is due, or for
+  one placement's contract with its checks and vouchers.
+- Draft new payments, check numbers, paid marks, rollovers, early endings and
+  cancellations for Investors, saved only when you confirm.
+- Make an investor payment's payable voucher (always waiting for its
+  approvers) and, for Treasury, its check voucher.
+- Reconcile Investors with Disbursements, the books and your bank statement.
+
 ## 1.2.1 (2026-12-14)
 
 - The plugin is now named `lightem`, ready for Claude's directory. Its

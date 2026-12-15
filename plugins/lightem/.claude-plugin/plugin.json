@@ -1,6 +1,6 @@
 {
   "name": "lightem",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "description": "Lightem skills for Claude through your company's Lightem connector: reports and dashboards, setup, petty cash, inventory setup and chart of accounts, Sales, IMS, Fixed Assets, Hotel, Automotive and School records as drafts you check, bank reconciliation, BIR reports, books checks, PDFs and slides in your business unit's colours, and signing out or switching to another company or account.",
   "author": {
     "name": "Lightem Solutions Inc.",
